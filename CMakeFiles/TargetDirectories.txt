@@ -1,0 +1,3 @@
+/Users/garvsharma/Trinity/Organ Donation & Transplant Coordination System (C++)/CMakeFiles/OrganTransplantSystem.dir
+/Users/garvsharma/Trinity/Organ Donation & Transplant Coordination System (C++)/CMakeFiles/edit_cache.dir
+/Users/garvsharma/Trinity/Organ Donation & Transplant Coordination System (C++)/CMakeFiles/rebuild_cache.dir
